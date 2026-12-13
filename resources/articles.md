@@ -1,0 +1,401 @@
+# 文章、博客与资讯
+
+收集到的文章、博客与资讯。每条后面注明来源平台；判断不出平台时写域名。
+
+- [WIN10系统使用自带软件进行无线802.1X认证时的配置方法 - 华为企业互动社区](https://forum.huawei.com/enterprise/cn/zh/thread/blog/580922944220184576?blogId=580922944220184576) — 华为企业互动社区
+- [API易：OpenRouter中文版，简单易用，稳定高性价比的API服务 - Apiyi.com Blog](https://help.apiyi.com/openrouter-in-china.html) — help.apiyi.com
+- [YouTube](https://www.youtube.com/) — YouTube
+- [Home / X](https://x.com/home) — X
+- [Facebook](https://www.facebook.com/) — Facebook
+- [关于 | OpenAI](https://openai.com/about/) — OpenAI
+- [Reuters | Breaking International News & Views](https://www.reuters.com/) — Reuters
+- [LoveFrom,](https://www.lovefrom.com/) — lovefrom.com
+- [爱从，乔尼](https://www.lovefrom.com/jony) — lovefrom.com
+- [探索 - 在 TikTok 上发现你喜欢的视频](https://www.tiktok.com/explore) — TikTok
+- [Sify 技术 |面向数字化转型的 ICT 解决方案 --- Sify Technologies | ICT Solutions for Digital Transformation](https://www.sifytechnologies.com/) — sifytechnologies.com
+- [DeepSeek 精简的全新 R1 AI 模型可在单个 GPU 上运行 | TechCrunch](https://techcrunch.com/2025/05/29/deepseeks-distilled-new-r1-ai-model-can-run-on-a-single-gpu/) — TechCrunch
+- [Trends_Artificial_Intelligence.pdf](https://www.bondcap.com/report/pdf/Trends_Artificial_Intelligence.pdf) — bondcap.com
+- [Google 官方博客](https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/) — Google
+- [TechCrunch | 初创企业和技术新闻](https://techcrunch.com/) — TechCrunch
+- [弑仟士 | 一个喜欢AI的设计师（模型训练师）](https://szqs.site/) — szqs.site
+- [AI For Good Lab - Microsoft Research](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/?msockid=36ea52cb9a16665915f541009ba567d8) — Microsoft
+- [Microsoft Elevate：以人为本 - 微软问题](https://blogs.microsoft.com/on-the-issues/2025/07/09/elevate/) — Microsoft
+- [提升社区 | Microsoft Elevate](https://www.microsoft.com/en-us/elevate) — Microsoft
+- [Wikipedia - Wikipedia](https://en.wikipedia.org/wiki/Wikipedia) — 维基百科
+- [nilenso](https://nilenso.com/) — nilenso.com
+- [怕 AI 搶飯碗？這十種方法助你成為不可替代的職場人才 | TechNews 科技新報](https://technews.tw/2025/06/30/10-ways-not-let-ai-replace-you/) — TechNews 科技新报
+- [科学网—解答科学问题，23个AI模型谁更行？](https://news.sciencenet.cn/sbhtmlnews/2025/7/385421.shtm) — 科学网
+- [AI - 科技島-掌握科技新聞、科技職場最新資訊](https://www.technice.com.tw/category/issues/ai/) — technice.com.tw
+- [中国人工智能AI企业投融资数据 - SoHoBlink人工智能行业网站](https://www.sohoblink.com/c/tznews.php) — sohoblink.com
+- [PaaS-钛媒体官方网站](https://www.tmtpost.com/tag/1041143) — 钛媒体
+- [雷峰网_读懂智能&未来](https://www.leiphone.com/) — 雷锋网
+- [用户投稿 - IT之家](https://dyn.ithome.com/tougao/) — IT之家
+- [前沿科技-虎嗅网](https://www.huxiu.com/channel/105.html) — 虎嗅
+- [虎嗅网](https://www.huxiu.com/contribute.html) — 虎嗅
+- [中国企业投融资事件 - SoHoBlink科技公司数据库](https://www.sohoblink.com/c/tznewssearch.php) — sohoblink.com
+- [腾讯网-科技](https://news.qq.com/ch/tech) — 腾讯新闻
+- [网易新闻](https://news.163.com/) — 网易
+- [快科技--科技改变未来](https://www.mydrivers.com/) — 快科技
+- [比特网](http://www.chinabyte.com/) — 比特网
+- [新浪网](https://www.sina.com.cn/) — 新浪
+- [入驻新浪看点](https://mp.sina.com.cn/#/type) — 新浪
+- [朱民：未来18个月，中国将出现超百项“DeepSeek式突破”-中新网](https://www.chinanews.com/cj/2025/06-25/10437475.shtml) — 中国新闻网
+- [“AI╋”培育经济增长新动能_中国经济网——国家经济门户](http://www.ce.cn/cysc/newmain/yc/jsxw/202506/t20250626_2340467.shtml) — 中国经济网
+- [出分了！豆包大模型1.6高考成绩出炉，直逼“清北”](https://mp.weixin.qq.com/s?__biz=MjM5MjI4MzU4MA==&mid=2658574847&idx=1&sn=f6b04b2d9dc6a22f56767f5cc83054e2&chksm=bc5d4ea9ae765795b2d21e56ff5ad46281c9bc0a0f67e7b8dc617bbcf64f7b9cec74956db83e#rd) — 微信公众号
+- [研发进展缓慢，苹果或考虑放弃自研AI模型](https://www.stcn.com/article/detail/2327278.html) — 证券时报
+- [生成式 AI 美國普及程度高，超過 1/3 人口在用 | TechNews 科技新報](https://technews.tw/2025/07/01/genai-in-us/) — TechNews 科技新报
+- [【北美智权报】185期：2025年全球AI服务器市场迎来变革时刻 | 北美智权报│专利申请│商标申请│专利新闻│侵权分析│专利地图│专利检索│专利布局│FTO│美国专利│智财顾问│无形资产](https://naipnews.naipo.com/zh-hans/year-2025/no-185) — naipnews.naipo.com
+- [【北美智权报183期】开源技术在AI潮流下的重要性：风险与进步共存](https://naipnews.naipo.com/zh-hans/21968) — naipnews.naipo.com
+- [华为和百度同日开源AI大模型 生态竞争加剧 | 联合早报](https://www.zaobao.com.sg/realtime/china/story20250701-7036502?ref=sidebar-realtime) — 联合早报
+- [热浪数据 - 短视频与直播电商一站式数据分析平台 - 首页](https://www.relangdata.cn/) — relangdata.cn
+- [要闻-首页 | 新闻决定影响力 |《每日经济新闻》报社旗下网站](https://www.nbd.com.cn/columns/3/) — 每日经济新闻
+- [(99+ 封私信) 手把手教程：用七牛云 + Obsidian + PicGo，搭建创作者的高效内容工作流 - 知乎](https://zhuanlan.zhihu.com/p/1974183335203995723) — 知乎
+- [从音视频云到多模态AI布局：七牛云AI业务增长之路再添算力引擎-36氪](https://36kr.com/p/3473024344709504) — 36氪
+- [Voice AI Agent 知识库：打造你自己的语音智能体！](https://mp.weixin.qq.com/s/EFcZsXeTVd9p8gpl3R2Fcg?t=pages/image_detail&scene=1&version=4.1.38.70519&platform=mac) — 微信公众号
+- [通过对话式 AI 引擎，我15分钟让 DeepSeek 开口说话了](https://mp.weixin.qq.com/s/zBkU7Hn2gUTSWILKHmA1rg) — 微信公众号
+- [拆解 | 88元, 国产开源ESP32小智AI机器人，搭载DeepSeek、通义Qwen2.5-Max - 53AI-AI知识库|大模型知识库|大模型训练|智能体开发](https://www.53ai.com/news/zhinengyingjian/2025032057640.html) — 53ai.com
+- [(99+ 封私信 / 4 条消息) ESP32的开发板各系列型号有什么区别以及怎么选择？ - 知乎](https://www.zhihu.com/question/658933067/answer/3559171829) — 知乎
+- [(99+ 封私信 / 4 条消息) 用ESP32-C3做了一个不可能吃灰的开发板！ - 知乎](https://zhuanlan.zhihu.com/p/707294285) — 知乎
+- [小智ai大模型聊天机器人详细制作教程_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV12CcFeqEiR/?vd_source=ab1307c40d7128a4b0b06fbc34b6fe0a) — 哔哩哔哩
+- [手工打造你的 AI 女友，新手入门教程【硬件篇】_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1XnmFYLEJN/?spm_id_from=333.337.search-card.all.click) — 哔哩哔哩
+- [(99+ 封私信 / 4 条消息) 智能助手开源项目：小智（Xiaozhi-ESP32），轻松打造个人 AI 助理 - 知乎](https://zhuanlan.zhihu.com/p/17299115609) — 知乎
+- [(99+ 封私信 / 2 条消息) 小智AI关注热度直线上升，十方融海开源共享为世界贡献“中国智慧”！ - 知乎](https://zhuanlan.zhihu.com/p/31874535789) — 知乎
+- [用AI大模型重新定义传统玩具！涂鸦方案赋能客户打造火爆全球的AI玩具](https://mp.weixin.qq.com/s/PTcfxVdEdDVGKOkZ_P6zuA) — 微信公众号
+- [Fuzzoo亮相MWC 2025！全球瞩目！](https://mp.weixin.qq.com/s/H1DAEIk51iWd69U7GVUiRA) — 微信公众号
+- [孩子王：基于扣子平台搭建全新 KidsGPT 智能应用 - 客户案例 - 扣子](https://www.coze.cn/customers/haiziwang) — coze.cn
+- [乐鑫+扣子：开启下一代智能终端的开发范式 - 客户案例 - 扣子](https://www.coze.cn/customers/lexin) — coze.cn
+- [孩子王，也做了个AI玩具](https://mp.weixin.qq.com/s/L42MW8B9nND5pwXjP-MVbA) — 微信公众号
+- [技术博客 - SegmentFault 思否](https://segmentfault.com/blogs) — 思否
+- [七牛云CEO许式伟：从产业需求视角看，云计算行业正处蓝海｜探路2022-钛媒体官方网站](https://www.tmtpost.com/5975513.html) — 钛媒体
+- [DeepPath 最新资讯 - AI助理相关新闻和产品动态](https://deeppath.cc/news) — deeppath.cc
+- [重磅喜讯！DeepPath时踪v0.3正式开启公测，MCP Hackathon夺冠之作等你体验](https://mp.weixin.qq.com/s/CBb_yi2Q3c06MgaeFFyJZA?mpshare=1&scene=1&srcid=0602HHRfIoeniuLmbD1ObWx6&version=4.1.36.70499&platform=mac#rd) — 微信公众号
+- [云主机上手教程：轻量应用服务器体验 - 阮一峰的网络日志](https://www.ruanyifeng.com/blog/2022/06/cloud-server-getting-started-tutorial.html) — 阮一峰的网络日志
+- [阮一峰的网络日志 ： 全部文章（按分类查看）](https://www.ruanyifeng.com/blog/archives.html) — 阮一峰的网络日志
+- [分类：开发者手册 - 阮一峰的网络日志](https://www.ruanyifeng.com/blog/developer/) — 阮一峰的网络日志
+- [AI 编程助手 Cursor 提供 Web 和移动端版本 - OSCHINA - 中文开源技术交流社区](https://www.oschina.net/news/358117/cursor-web-and-mobile-agent) — 开源中国
+- [ML-Master: Towards AI-for-AI via Integration of Exploration and Reasoning](https://sjtu-sai-agents.github.io/ML-Master/) — sjtu-sai-agents.github.io
+- [Grok 4泄露！6大关键特性曝出，马斯克团队搭帐篷通宵，要用它重写人类知识库](https://mp.weixin.qq.com/s/ceK6Wf2mbsXWLeyU3CYLeA) — 微信公众号
+- [AI&Society百人百问](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MjM5OTE0ODA2MQ==&action=getalbum&album_id=3526944473190105092&subscene=7&nolastread=1&devicetype=iMac%20MacBookPro14%2C1%20OSX%20OSX%2013.7.6%20build%2822H625%29&version=13080a10&lang=zh_CN&nettype=WIFI&ascene=78&fontScale=100) — 微信公众号
+- [人工智能教育专业：培养AI领域“播种者” - 今日头条](https://www.toutiao.com/article/7524882170113049127/?upstream_biz=doubao&source=m_redirect) — 头条号
+- [背靠英伟达的Perplexity发布AI智能体浏览器 挑战市场霸主谷歌](https://www.cls.cn/detail/2080946) — 财联社
+- [比尔・盖茨预言：百年内，AI仍无法取代人类程序员 _人工智能_InterGPT-AI编程社区](https://aicoding.csdn.net/686fab49080e555a88cea297.html) — CSDN
+- [比尔・盖茨：即使 100 年后，AI 也无法完全取代人类进行编程工作|比尔|盖茨|AI_新浪科技_新浪网](https://finance.sina.com.cn/tech/digi/2025-07-09/doc-infewutf4559328.shtml) — 新浪
+- [Hugging Face 开源机器人 Reachy Mini 开启预定](https://mp.weixin.qq.com/s?__biz=Mzk0MDQyNTY4Mw==&mid=2247494971&idx=1&sn=c3f702809b6daebd2cee74fa71f18b15&scene=21#wechat_redirect) — 微信公众号
+- [AI 時代，我們該如何重塑技能學習與學校教育？ | TechNews 科技新報](https://technews.tw/2025/07/11/rethinking-education-how-ai-is-forcing-us-to-redesign-learning-and-skills-development/) — TechNews 科技新报
+- [🌟💻 比尔・盖茨预言：百年内，AI仍无法取代人类程序员 - 省心Ai，聚合AI，融合AI，DeepSeek，chatGPT，OpenAI](https://shengxinai.com/archives/bi-er-gai-ci-yu-yan-bai-nian-nei-aireng-wu-fa-qu-dai-ren-lei-cheng-xu-yuan) — shengxinai.com
+- [人工智能教育专业：培养AI领域“播种者”--教育--人民网](http://edu.people.com.cn/n1/2025/0709/c1006-40517825.html) — 人民网
+- [AI大事件 - 省心Ai，聚合AI，融合AI，DeepSeek，chatGPT，OpenAI](https://shengxinai.com/tags/aida-shi-jian) — shengxinai.com
+- [科技巨头逐鹿AI编程，亚马逊入局__财经头条__新浪财经](https://t.cj.sina.com.cn/articles/view/1651428902/626ece2602001cg0m?from=tech) — 新浪
+- [MiniMax推出Agent全栈开发功能！一句话聊出演唱会选座系统，可锁座可支付](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652785816&idx=3&sn=4f648368a6a655689c0ce435cd33b761&scene=21#wechat_redirect) — 微信公众号
+- [ChatGPT Agent 发布：全整理](https://mp.weixin.qq.com/s/oaS0EDefVLvw-wMEPC8Xlw) — 微信公众号
+- [AI开发圈地震！Cursor多款模型在中国大陆不能用了，程序员要求退钱](https://mp.weixin.qq.com/s/US2dJo6lK3RKceq0CWPPVw) — 微信公众号
+- [盘点！58家代表未来趋势的科创教育品牌，谁将脱颖而出？](https://www.iyiou.com/news/2019030994320) — 亿欧
+- [超脑AI孵化器——一场AI时代的创新教育实验](https://mp.weixin.qq.com/s/ASb1OCJQXiNgn7I7SFqo8Q) — 微信公众号
+- [人机共生主题挑战——助力孩子更好地面对未来](https://mp.weixin.qq.com/s/oCZU8ZPySBg4WAGgPJRNrg) — 微信公众号
+- [一堂超好玩儿的离谱村 AI 课以及后续开源共创预告](https://mp.weixin.qq.com/s?__biz=MzA4MjM5MDI0Ng==&mid=2648506776&idx=1&sn=8906697efa6f69de142e406d902237e3&chksm=86ce14a226efdb19d7300b16f80976e36a75115ebc40d3b751620d55d1b4073ae5d43fdd9e30&scene=126#rd) — 微信公众号
+- [和孩子组队玩转 AI：一场全家协作的特别挑战](https://mp.weixin.qq.com/s?__biz=MzA4MjM5MDI0Ng==&mid=2648508186&idx=1&sn=bad9cd90dcb37e2597514c2d67402a2e&chksm=864bc409923aceda50fd3f38323cbb07b49f5114dabb28832b31afb40994b59a6d549e729b7c&scene=126#rd) — 微信公众号
+- [(99+ 封私信) Brief到底该咋写？ - 知乎](https://zhuanlan.zhihu.com/p/590524947) — 知乎
+- [(1) AI Fund’s GP, Andrew Ng: Biggest Bottlenecks in AI & How LLMs Can Be Used as a Geopolitical Weapon? - YouTube](https://www.youtube.com/watch?v=rT74mF6_NhQ) — YouTube
+- [(9 封私信) Claude Code 使用指南：安装与进阶技巧 - 知乎](https://zhuanlan.zhihu.com/p/1937452320133714498) — 知乎
+- [【计算机科学速成课】\[40集全/精校\] - Crash Course Computer Science_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1EW411u7th/?vd_source=8258bbc6435e15ca9d2c57be752b837a) — 哔哩哔哩
+- [高质量且免费的计算机基础公开课推荐 - 知乎](https://zhuanlan.zhihu.com/p/514860591) — 知乎
+- [Claude Code 与 OpenAI Codex：2025 年哪个更好？| 博客 — Northflank](https://northflank.com/blog/claude-code-vs-openai-codex) — northflank.com
+- [(99+ 封私信 / 3 条消息) 首页 - 知乎](https://www.zhihu.com/) — 知乎
+- [InfoQ - 促进软件开发及相关领域知识与创新的传播-极客邦](https://www.infoq.cn/) — InfoQ
+- [【线下活动 | 邀请函】AI Agent 生态路演会：微软生态 + 出海资源，解锁企业数智出海新局](https://mp.weixin.qq.com/s/bZ6UXB1AgyHGH4_yR_pd5A) — 微信公众号
+- [活动预告 | 12月03日AI Agent创新力量投资路演邀您出席！](https://mp.weixin.qq.com/s/BNROe1ZWXE1HSipRk0XmJA) — 微信公众号
+- [保姆级教程 | 专业创作者都在用的 Obsidian + PicGO + 七牛云全自动工作流](https://mp.weixin.qq.com/s/xyDVwPrjbo1dAYZRXuRlxg) — 微信公众号
+- [议程揭晓 | 2025 IDEA大会：年度成果发布，科创领军齐聚，共议智能未来](https://mp.weixin.qq.com/s/doYtoyh97cW2ysJTFnB67w) — 微信公众号
+- [微信公众平台](https://mp.weixin.qq.com/s/89zOGxYL-nDTFRW1x62-Gg) — 微信公众号
+- [Qwen](https://qwen.ai/blog?id=87dc93fc8a590dc718c77e1f6e84c07b474f6c5a&from=home.latest-research-list) — qwen.ai
+- [(19) AI era skills: Why cultivating agency matters more than job titles | Max Schoening (Notion) - YouTube](https://www.youtube.com/watch?v=mCO-D3pkviM) — YouTube
+- [AI 黑客松报名启动！Solana 之年 / Vitalik 谈华语开发者 / 26个值得关注 Web3 赛道！Solana / BNB Vibe Coding 黑客松](https://mp.weixin.qq.com/s/XDBrma1LPxlVzyOVRh1vpg?mpshare=1&scene=1&srcid=0128FSP7xahXu86WKCLftS4r&from=industrynews&color_scheme=light#rd) — 微信公众号
+- [线上代码敲麻了？1.31，来北京和你的“AI搭子”赛博面基！](https://mp.weixin.qq.com/s/sPF6jdK04sU0TFJscI-vkg) — 微信公众号
+- [Vibe Hacks #02 来了！我们准备了 2 万奖金，请你来上海参与一场 Podcast 主题的黑客松！](https://mp.weixin.qq.com/s/1o8Brl5M1FMEKWTN8u881Q) — 微信公众号
+- [(56) Clawd Bot - Your Own AI Assistant that can do ANYTHING - YouTube](https://www.youtube.com/watch?v=5kkIJNUGFho) — YouTube
+- [如何安装 Clawd Bot | 尼尔·斯蒂芬森](https://www.neilstephenson.com/articles/how-to-install-clawd-bot) — neilstephenson.com
+- [X](https://x.com/digitalocean/status/2015812024480010456?s=46) — X
+- [Claude Cowork 落地指南：任务模板、安全护栏与成果物交付 – Claude 中文 - Claude AI 开发技术社区](https://claudecn.com/blog/claude-cowork-landing-guide/) — claudecn.com
+- [🚀2026年首个AI Agent神器！Claude Cowork深度实测：浏览器自动化+本地文件操作全打通！一句话让AI帮你做表格、分析数据、写报告，效率恐怖_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1rcr5BVE7a/?spm_id_from=333.337.search-card.all.click&vd_source=ab1307c40d7128a4b0b06fbc34b6fe0a) — 哔哩哔哩
+- [X](https://x.com/Khazix0918/status/2013195489731309798) — X
+- [Claude's Constitution \\ Anthropic](https://www.anthropic.com/constitution) — Anthropic
+- [StrongVPN macOS / OS X 应用指南 – StrongVPN](https://support.strongvpn.com/hc/en-us/articles/360002889513-StrongVPN-macOS-OS-X-App-Guide) — support.strongvpn.com
+- [(2) Stopa on X: "How well do GPT-5 and Opus 4.1 vibe-code apps? We wanted to find out, so we asked them both to build a full-stack chiptunes app on @instant_db! Here's what they got, and what we learned: https://t.co/G9NmNuexmR" / X](https://x.com/stopachka/status/1953962313037513061) — X
+- [克劳德作品 4.6 \\ 人择](https://www.anthropic.com/news/claude-opus-4-6) — Anthropic
+- [DeepSeek V3.2 正式版：强化 Agent 能力，融入思考推理 | DeepSeek API Docs](https://api-docs.deepseek.com/zh-cn/news/news251201) — DeepSeek
+- [youtube.com/watch?v=1iXQkaPhDwo&pp=wgIGCgQQARgD&feature=push-fr&attr_tag=jGim7mAfrqSbKcAV%3A6&parentCsn=ZLgidb8YpGjtXIQx&parentTrackingParams=CAAQhsUBIhMIqYHN5ar_lAMVn_vnAx1-mxWvkgEYVUNIMWZuQUdjS0xPaXJxWWdpLWdLY013sgEpChZqV3RqX0JTR2E3MTlZenFOUUhxLVhnEJQBGgwIrPuq0QYQ0JGV1wE%3D](https://www.youtube.com/watch?v=1iXQkaPhDwo&pp=wgIGCgQQARgD&feature=push-fr&attr_tag=jGim7mAfrqSbKcAV:6&parentCsn=ZLgidb8YpGjtXIQx&parentTrackingParams=CAAQhsUBIhMIqYHN5ar_lAMVn_vnAx1-mxWvkgEYVUNIMWZuQUdjS0xPaXJxWWdpLWdLY013sgEpChZqV3RqX0JTR2E3MTlZenFOUUhxLVhnEJQBGgwIrPuq0QYQ0JGV1wE=) — YouTube
+- [土区Plus价格翻倍！现在如何稳定订阅ChatGPT Plus？美区Apple ID喂饭级订阅教程_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1h2Ju6hE3r/?spm_id_from=333.337.search-card.all.click&vd_source=8258bbc6435e15ca9d2c57be752b837a) — 哔哩哔哩
+- [实测 9 款 AI 架构图工具：从 Mermaid 美化到 GPT-Image2，一份选型清单](https://mp.weixin.qq.com/s/oLyP-dm7ctjZNe8IQKf5dA) — 微信公众号
+- [Xian | 弦 on X: "我的💗核心收藏：12 个足够覆盖大多数需求 🏆https://t.co/LYlPPJvDFg — 每日更新的综合设计精选，网页、品牌、字体、动效都能看。 🥈Lapa Ninja — 找落地页最实用，支持按行业、风格、颜色和建站工具筛选。 🥉Land-book — 现代商业网站与作品集灵感，整体质量比较稳定。 4、Awwwards — https://t.co/UJ6rW6uGyA" / X](https://x.com/Xian0063/status/2088680657275039801) — X
+- [产品级AI应用的核心：上下文工程](https://mp.weixin.qq.com/s/93rEhMY7rIUlHIiPPDvEag?mpshare=1&scene=1&srcid=0804uXM4mXJlfYrEhpvEWBmE&version=4.1.38.70519&platform=mac#rd) — 微信公众号
+- [AI最新资讯_人工智能新闻头条_AI行业动态 | AIBase](https://news.aibase.com/zh/news) — news.aibase.com
+- [量子位 | 追踪人工智能新趋势，报道科技行业新突破](http://www.qbitai.com/) — 量子位
+- [机器之心](https://www.jiqizhixin.com/) — 机器之心
+- [三花 AI 资讯 | 人工智能新闻 | 人工智能消息与行业资讯动态 | 三花 AI | 免费 AI 应用 | 1000+ AI 导航合集 | 每日精选国内外 AI 资讯](https://sanhua.himrr.com/news) — sanhua.himrr.com
+- [最新链接 | Hacker News --- New Links | Hacker News](https://news.ycombinator.com/newest) — Hacker News
+- [OceanBase 社区](https://open.oceanbase.com/blog/essay-competition#AboutArticleSolicition) — open.oceanbase.com
+- [如何取消我的订阅？ – StrongVPN](https://support.strongvpn.com/hc/en-us/articles/115003235814-How-to-Cancel-My-Subscription) — support.strongvpn.com
+- [如何构建你的代理：11 种提示技术，打造更优秀的 AI 代理 - Augment Code](https://www.augmentcode.com/blog/how-to-build-your-agent-11-prompting-techniques-for-better-ai-agents) — augmentcode.com
+- [与 Figure AI 首席执行官 Brett Adcock 的一次坦诚对话 - YouTube](https://www.youtube.com/watch?v=_Xct1BCLylc) — YouTube
+- [资讯 | 量子位](https://www.qbitai.com/category/%e8%b5%84%e8%ae%af) — 量子位
+- [外商投资安全审查工作机制办公室(国家发展改革委)对外资收购Manus项目作出安全审查决定_政府信息公开_政务公开-国家发展改革委](https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20623) — zfxxgk.ndrc.gov.cn
+- [Newt — pixel art, code underneath](https://newt.sh/) — newt.sh
+- [Pablo Stanley on X: "made a pixel art tool where every pixel is code, not raster try it → https://t.co/GWMWF2JexF https://t.co/8l3OAd7IKr" / X](https://x.com/pablostanley/status/2061251720223821859) — X
+- [Smirnova 🏳️‍⚧️🍡 on X: "苹果的 TouchBar 不应该死的那么早： https://t.co/tQvLJipyie" / X](https://x.com/smiroyama/status/2061275022703091741/photo/1) — X
+- [Smirnova 🏳️‍⚧️🍡 on X: "苹果的 TouchBar 不应该死的那么早： https://t.co/tQvLJipyie" / X](https://x.com/smiroyama/status/2061275022703091741) — X
+- [Dani Bayanov on X: "Created crazy procedural Vines plants with physics using Codex https://t.co/Gr0NuKbQX8" / X](https://x.com/DaniyarUI/status/2061507476755804345) — X
+- [Wiggle Scanner](https://lab-wiggle-scanner.netlify.app/) — lab-wiggle-scanner.netlify.app
+- [mooh 🪐 on X: "Wiggly 3D models projected onto a render target plane to mimic a scanner-like effect. Live: https://t.co/e45JFbK5Lr Source Code: https://t.co/Fw38gIotQg Inspiration: https://t.co/2wyCCfmL8H #threejs #r3f #webgl #wiggle https://t.co/nNvuLq8srH" / X](https://x.com/moohdev/status/2061748515521413393) — X
+- [MiniMax (official) on X: "Introducing MiniMax M3: The First Open-Weights Model to Combine Three Frontier Capabilities - Coding &amp; Agentic Frontier: 59.0% SWE-Bench Pro, 66.0% Terminal Bench 2.1, 34.8% SWE-fficiency, 28.8% KernelBench Hard, 74.2% MCP Atlas - MiniMax Sparse Attention scales context to 1M - https://t.co/TF891iJukF" / X](https://x.com/MiniMax_AI/status/2061266317815296322) — X
+- [NVIDIA AI (@NVIDIAAI) / X](https://x.com/NVIDIAAI) — X
+- [Sapient Intelligence on X: "Introducing HRM-Text. An ultra-lean 1B-parameter reasoning language model designed to deliver strong general performance with a fraction of the data, compute, and infrastructure. Trained on just 40B structured tokens, HRM-Text achieves competitive performance while using https://t.co/MeFZ5wcMo7" / X](https://x.com/Sapient_Int/status/2056510383935172798) — X
+- [Mustafa Suleyman on X: "Super excited to announce seven new world-class MAI models today. They represent what we consider a new era in AI designed to keep you in control and on the frontier. First is our text foundation model, MAI-Thinking-1, exceptionally strong on reasoning and SWE tasks. - It’s a https://t.co/bPDq0nQwlh" / X](https://x.com/mustafasuleyman/status/2061880164498428188) — X
+- [Building a hill-climbing machine: Launching seven new MAI models | Microsoft AI](https://microsoft.ai/news/building-a-hillclimbing-machine-launching-seven-new-mai-models/) — Microsoft
+- [好奇猫a on X: "硅基圣经… https://t.co/kSCHojODDq" / X](https://x.com/acnekot/status/2062372867040567322) — X
+- [xAI (@xai) / X](https://x.com/xai) — X
+- [Warren on X: "因为上周无聊，把两年前买的氛围灯改成了 Vibe Coding 状态灯，一堆人找我问解决方案。 经过这两天的使用和优化，目前已经无 BUG 了，而且支持多编程任务同时进行。 用的 Yeelight 灯带，目前我用的型号已经停产，官方有最新款，理论上也是可以用的，购买前建议问下客服。 https://t.co/iKEj1qGfxk" / X](https://x.com/WarrenLau_/status/2061334051215094145) — X
+- [(73) NVIDIA GTC Taipei 2026 Keynote | Full Replay - YouTube](https://www.youtube.com/watch?v=wSp6AiNIrsY&t=239s) — YouTube
+- [NVIDIA GTC Taipei 2026 Keynote with CEO Jensen Huang | June 1](https://www.nvidia.com/en-tw/gtc/taipei/keynote/?ncid=no-ncid) — NVIDIA
+- [Surface Laptop Ultra: The new performance Surface Laptop | Microsoft Surface](https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra/?OCID=oosocial_Devices_Surface_Launch_868jv0r18) — Microsoft
+- [Microsoft Surface on X: "Introducing Surface Laptop Ultra. Built for world makers. Designed for what's next. The most powerful Surface laptop ever. Coming Fall 2026. Sign up to learn more: https://t.co/k8aEX2pTAy https://t.co/bY1NdzNnie" / X](https://x.com/surface/status/2061329225886453989) — X
+- [Cloudflare - Search / X](https://x.com/search?q=Cloudflare&src=typed_query) — X
+- [AI Cloud powered by NVIDIA](https://nebius.com/ai-cloud?utm_term=nvidia%20gpu&utm_campaign=FY26_DM_NB_PSE_PUR_GG_NA_nvidia-gpus&utm_source=google&utm_medium=cpc&hsa_acc=3900112445&hsa_cam=23636230707&hsa_grp=193593229386&hsa_ad=806054892665&hsa_src=g&hsa_tgt=kwd-336290385764&hsa_kw=nvidia%20gpu&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=23636230707&gbraid=0AAAAA-WCWHU6jltbkqyx1nSKqp-y0PWXM&gclid=Cj0KCQjwrZTRBhDSARIsAHidYffkOJhR3yYzzww6meNFJ59jtSYSQkhK8BqAz7vBDPIMvUjatTn0kNEaAlYbEALw_wcB) — nebius.com
+- [Xmax AI - API Platform](https://platform.xmax.ai/) — platform.xmax.ai
+- [Basalt on X: "Introducing Monolith-1.0: Frontier Reasoning, Open Weights - 1.57T-param Mixture-of-Experts, 49.5B active per token - Native 1M-token context (2²⁰), extended via a two-stage YaRN curriculum - Trained on 60T tokens across 12,288 Ascend 910C NPUs - Frontier SOTA open-source model https://t.co/ODvG1DIgRR" / X](https://x.com/basaltlabs/status/2078215602745786457) — X
+- [userluke on X: "30 years of the Internet, visualized in one map 🌍 I mapped every country by how fast it went from 10% to 50% internet adoption. I expected late adopters to catch up the fastest. The data told a different story. 🧵 👉 https://t.co/P4eWCmo1kH https://t.co/mWKk6ECehB" / X](https://x.com/userluke_/status/2077418761980653961) — X
+- [Basalt Chat](https://basaltlabs.org/chat) — basaltlabs.org
+- [(11) Itsvishal on X: "Does anyone know what this guy is doing? https://t.co/MEAmWwHQ0J" / X](https://x.com/itsvishaltwt/status/2081574662346363135) — X
+- [(11) Ben Burtenshaw on X: "don't worry. I've setup the logos so we're all included. play below https://t.co/C70sCGer3n" / X](https://x.com/ben_burtenshaw/status/2081402417992654915) — X
+- [(11) Karun Singh on X: "We're hiring a Research Engineer at @Arsenal ⚽🔴⚪ to work directly with our Men's First Team! We're building state-of-the-art AI models for the football domain. This role will focus on building the application layer for our research to advance coaching and analysis workflows. https://t.co/F2WXIhkJJe" / X](https://x.com/karun1710/status/2080382035613405584) — X
+- [(11) Yangqing Jia on X: "We are starting Intent Lab, building an autonomous team we call "fleet" that turns intent into production software. Today we are sharing some early results: the fastest GLM5.2 inference engine, one shot database creation, and a fully verified agent filesystem." / X](https://x.com/jiayq/status/2082135245776920681) — X
+- [Lilian Weng on X: "It is a hard and sad decision. I shared this message with folks at Thinky. Thank you all for the time together♥️ Just as the last sentence in my message: The future worth building is human. https://t.co/VGb5fM5chX" / X](https://x.com/lilianweng/status/2081816923088814421) — X
+- [有点新鲜-GPU](https://x.com/kylejeong/status/2088686659474759774) — X
+- [有点新鲜02-日历](https://x.com/AlexWeichart/status/2088173483264217469) — X
+- [有点新鲜03-大佬离职](https://x.com/Yuchenj_UW/status/2088651588491784626) — X
+- [Manish Kumar on X: "Found a fun way to generate QR codes that don’t look like QR codes. - Enter a URL and it grows a 3D tree from the code itself - The ground grid is the actual scannable QR - Switch between Spring, Summer, and Autumn looks - Runs fully in the browser, nothing uploaded - Tap the https://t.co/UdSii4N75H" / X](https://x.com/Manixh02/status/2092158857032433869) — X
+- [ICQR Magic Tree — 3D QR Code Generator](https://tree.icqr.com/) — tree.icqr.com
+- [ICQR Magic Tree — 3D QR Code Generator](https://tree.icqr.com/?q=MjZodHRwczovL2ljcXIuY29tLw) — tree.icqr.com
+- [(8) Teddy on X: "We've designed a custom stratospheric balloon platform weighing just under 10 g. anyone can build and launch one by following the docs https://t.co/OcJ2nhbYBA https://t.co/T312dz9oOv" / X](https://x.com/WarnerTeddy/status/2113697705461739616) — X
+- [游戏中的特工 · 实验室 --- Agents in Games · Labs](https://labs.ycombinator.com/projects/games/index.html) — Y Combinator
+- [claude.dev Blog / technical writing for people building with Claude](https://claude.dev/) — Anthropic
+- [Uber 最新新闻与故事 | Uber 博客 --- Uber's Latest News & Stories | Uber Blog](https://www.uber.com/us/en/blog/?uclick_id=a70e734a-9ba3-4080-8272-e8a7ed3084d6) — Uber
+- [Cloudflare Blog](https://blog.cloudflare.com/) — Cloudflare
+- [Engineering at Meta - Engineering at Meta Blog](https://engineering.fb.com/) — Meta
+- [AI at Meta Blog](https://ai.meta.com/blog/) — Meta
+- [Stripe Blog: Online Payment Solutions Blog](https://stripe.com/blog) — Stripe
+- [Engineering Blog](https://www.linkedin.com/blog/engineering) — LinkedIn
+- [Learn about the latest ClickHouse tips, tricks and company announcements. | ClickHouse](https://clickhouse.com/blog) — clickhouse.com
+- [The Fly Blog](https://fly.io/blog/) — fly.io
+- [电商营销博客 - 电商新闻、在线商店运营技巧及更多资讯 - Shopify 中国](https://www.shopify.com/zh/blog) — Shopify
+- [首页 - GitHub 博客 --- Home - The GitHub Blog](https://github.blog/) — GitHub Blog
+- [Blog | vLLM](https://vllm.ai/blog) — vllm.ai
+- [Articles | Claude by Anthropic](https://claude.com/resources/articles?page=2) — Anthropic
+- [DFlash 2：并行绘图 — Inco AI --- DFlash 2: Keep Drafting Parallel — Inco AI](https://inco.ai/blog/dflash2/) — inco.ai
+- [开放知识格式如何改善数据共享 | Google Cloud 博客 --- How the Open Knowledge Format can improve data sharing | Google Cloud Blog](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing) — Google
+- [谷歌开发者博客发布 Agent2Agent 协议 (A2A) --- Announcing the Agent2Agent Protocol (A2A) - Google Developers Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) — Google
+- [wandermist on X: "The biggest Graph Engineering mistake everyone makes" / X](https://x.com/wandermist/status/2082757212770898333) — X
+- [How to Build an AI That Never Stops Learning | by Daniel García | Jul, 2026 | Medium](https://iamdgarcia.medium.com/how-to-build-an-ai-that-never-stops-learning-af376e4b9529) — Medium
+- [学习曲线 | Daniel | Substack](https://iamdgarcia.substack.com/) — Substack
+- [0816Cordis 在做什么：从 DeepSeek Harness 看](https://blog.antinomie.org/) — blog.antinomie.org
+- [0718Sumanth on X: "Loop Engineering Clearly Explained " / X](https://x.com/Sumanth_077/status/2078489959439437976) — X
+- [推测性解码如何让 LLM（低模态模型）发出“嘶嘶”声——莱昂妮·莫尼加蒂 --- How speculative decoding makes LLMs go brrr – Leonie Monigatti](https://leoniemonigatti.com/blog/speculative-decoding.html) — leoniemonigatti.com
+- [(9) Gauri Gupta on X: "LLM Optimization Interview Notes: Training and Inference " / X](https://x.com/gauri__gupta/status/2051882947758993815) — X
+- [扩展读取路径：如何在不损失延迟的情况下从 100 条记录扩展到 10 万条记录 | Bala 的博客 --- Scaling Read Paths: How to Grow from 100 to 100,000 Records Without Losing Latency | Bala's Blog](https://dkbalachandar.wordpress.com/2026/09/02/scaling-read-paths-how-to-grow-from-100-to-100000-records-without-losing-latency/) — WordPress
+- [为什么人工智能代理会撒谎、作弊和串通？ | 约书亚·本吉奥 --- Why are AI agents lying, cheating and coordinating? | Yoshua Bengio](https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating) — yoshuabengio.org
+- [(9) Shann³ on X: "How to Become a Marketing Engineer" / X](https://x.com/shannholmberg/status/2098004743536750869) — X
+- [(9) Vadym Kazulkin on X: ""How I Find Problems to Solve as a Staff Engineer". Finding problems worth solving isn’t separate from the rest of the job. It comes from staying engaged with people’s work long enough to see what no single request can show you. by Lalit Maganti https://t.co/ZRiKtQVC8s" / X](https://x.com/VKazulkin/status/2098819930594414700) — X
+- [(9) Karan🧋 on X: "How to Start Learning Inference Engineering (Why It's Everywhere)" / X](https://x.com/kmeanskaran/status/2097327050566852931) — X
+- [(9) Andrew Ng on X: "AI Engineering Skills Map: Shaping the build " / X](https://x.com/AndrewYNg/status/2098459474608672916) — X
+- [(9) Gaetan Semet on X: "Building Agentic Project Harness" / X](https://x.com/gsemetfr/status/2077498943085117460) — X
+- [(9) Gaetan Semet on X: "Guidelines, ADR and Structural checks" / X](https://x.com/gsemetfr/status/2090738194216051071?s=46) — X
+- [(10) Mr. Buzzoni on X: "300 AGENTS, ONE GRAPH, AND A LOOP THAT EDITS THE LOOP" / X](https://x.com/polydao/status/2096128417108287566) — X
+- [(10) RetroChainer on X: "GrokTrading: I Built My Agents a Trading Floor Instead " / X](https://x.com/RetroChainer/status/2094697904971579463) — X
+- [(10) Emm Tee on X: "How to build a full game with Blender and GPT 5.6 Astra (not just a demo)" / X](https://x.com/builtbysketch/status/2098773631249854478) — X
+- [How to Build a Self-Evaluating AI System: Automated Testing and Evaluation Pipelines for LLM Applications](https://www.freecodecamp.org/news/build-a-self-evaluating-ai-system-automated-testing-and-evaluation-pipelines-for-llm-apps/) — freeCodeCamp
+- [Avi Chawla on X: "Your Agent Harness Should Repair Itself" / X](https://x.com/_avichawla/status/2098710031021780999) — X
+- [Blog | Claude](https://claude.com/blog) — Anthropic
+- [Home - Google Developers Blog](https://developers.googleblog.com/) — Google
+- [OpenAI Newsroom | Applied AI | OpenAI](https://openai.com/index/mrc-supercomputer-networking/) — OpenAI
+- [Supercharging LLM inference on Google TPUs: Achieving 3X speedups with diffusion-style speculative decoding - Google Developers Blog](https://developers.googleblog.com/supercharging-llm-inference-on-google-tpus-achieving-3x-speedups-with-diffusion-style-speculative-decoding/) — Google
+- [NVIDIA Blog](https://blogs.nvidia.com/) — NVIDIA
+- [Documentation and more - AMD GPUOpen](https://gpuopen.com/learn/) — gpuopen.com
+- [Meta AI Publications](https://ai.meta.com/results/?content_types%5B0%5D=publication) — Meta
+- [Microsoft Research Blog - Microsoft Research](https://www.microsoft.com/en-us/research/blog/) — Microsoft
+- [Netflix TechBlog](https://netflixtechblog.com/) — Netflix Tech Blog
+- [工程技术 | 优步博客](https://www.uber.com/us/zh/blog/engineering/) — Uber
+- [Blog - IBM Research](https://research.ibm.com/blog) — IBM
+- [停止提示式人工智能，开始构建循环：Claude Code 的负责人如何停止提示式人工智能 --- Stop Prompting AI and Start Building Loops: How the Head of Claude Code Stopped Prompting AI](https://www.productmarketfit.tech/p/stop-prompting-ai-and-start-building) — productmarketfit.tech
+- [(11) ali on X: "22580: From GPT2 to Kimi3, Explained" / X](https://x.com/waterloo_intern/status/2081762065392541951) — X
+- [(11) Codez on X: "Context Engineering with Claude: 14-step roadmap from 0 to context architect ( Full-course )" / X](https://x.com/0xCodez/status/2081688702053396656) — X
+- [GitHub on X: "The harness is all you need (mostly)" / X](https://x.com/github/status/2082201573976056245) — X
+- [Dan's AI Notes | Substack](https://dankornas.substack.com/) — Substack
+- [Anthropic 08多智能体系统中的模式和问题 \\ 人本主义 --- Patterns and problems in multiagent systems \\ Anthropic](https://www.anthropic.com/research/multiagent-systems) — Anthropic
+- [vLLM (@vllm_project) / X](https://x.com/vllm_project) — X
+- [vLLM](https://docs.vllm.ai/en/stable/?utm_source=chatgpt.com) — docs.vllm.ai
+- [推测性程序化工具调用 | 张亚历克斯 --- Speculative Programmatic Tool Calling | Alex L. Zhang](https://alexzhang13.github.io/blog/2026/spec-ptc/) — alexzhang13.github.io
+- [杰夫·贝佐斯：2026年人工智能领域最具影响力的100人之一 --- Jeff Bezos: The 100 Most Influential People in AI 2026](https://time.com/collection/time100-ai/2026/jeff-bezos/) — TIME
+- [Stella Li: The 100 Most Influential People in AI 2026](https://time.com/collection/time100-ai/2026/ben-affleck/) — TIME
+- [Blog | OpenAI Developers](https://developers.openai.com/cookbook) — OpenAI
+- [外环，洞察先行：一个能够诊断生产环境代理的环境质量代理 - Google 开发者博客 --- The Outer Loop, Insights First: An Ambient Quality Agent That Diagnoses Your Production Agent - Google Developers Blog](https://developers.googleblog.com/the-outer-loop-insights-first-an-ambient-quality-agent-that-diagnoses-your-production-agent/) — Google
+- [从玩具到生产力：用真实项目讲透 AI Agent 的 Harness Engineering](https://mp.weixin.qq.com/s/xLdQ9Z3n3SNwaQtmrM28FA?from=industrynews&color_scheme=light) — 微信公众号
+- [Home | TiDB Docs](https://docs.pingcap.com/?_gl=1%2A14nge4q%2A_ga%2ANDQ2MjQ2MTM2LjE3ODE1MDg3MDM.%2A_ga_CPG2VW1Y41%2AczE3ODE1MDg3MDMkbzEkZzEkdDE3ODE1MDg3MzAkajMzJGwwJGgw%2A_ga_3JVXJ41175%2AczE3ODE1MDg3MDIkbzEkZzEkdDE3ODE1MDg3MTYkajQ3JGwwJGg3MzI5MDg4MDU.%2A_ga_ZEL0RNV6R2%2AczE3ODE1MDg3MTIkbzEkZzEkdDE3ODE1MDg3MzAkajQyJGwwJGgw) — docs.pingcap.com
+- [(2) Lunar on X: "Agent Harness Engineering vs Loop Engineering vs Graph Engineering" / X](https://x.com/LunarResearcher/status/2082076425465762082) — X
+- [t8y2/dbx | GitHub 仓库详情](https://www.kuro7983.com/repo/t8y2/dbx?utm_source=chatgpt.com) — kuro7983.com
+- [Avi Chawla on X: "The 2026 LLM Engineering Roadmap (with free and 100% open-source resources)" / X](https://x.com/_avichawla/status/2053049489963811135) — X
+- [Bojie Li](https://01.me/) — 01.me
+- [Research — Bojie Li (李博杰)](https://01.me/research/) — 01.me
+- [(5) ali (@waterloo_intern) / X](https://x.com/waterloo_intern) — X
+- [(5) Codez on X: "Andrej Karpathy predicted the future of AI once again: “Everyone’s paying for frontier models jobs a local 3B model could do. Small Local LLM's are the future.” this 11-page PDF breaks down Karpathy's Thesis for running that core on your own machine. the real question isn't https://t.co/LVGaWfF2e4" / X](https://x.com/0xCodez/status/2107892347027513578) — X
+- [(6) Iron Giant on X: "GROK BOT AGENTS: how to put your life on autopilot with your own AI team (10-step guide)" / X](https://x.com/irongiantXBT/status/2109293672495784029) — X
+- [DAIR.AI on X: "🥇Top AI Papers of the Week " / X](https://x.com/dair_ai/status/2109270464962916674) — X
+- [DAIR.AI on X: "Interesting paper from Microsoft on context-guided model routing. They found a nice trick to achieve cost-aware model routing for agents in a multi-turn setting at the user-turn level. If you route agent turns between a cheap model and an expensive one, they suggest giving the https://t.co/kkbzj0xqAj" / X](https://x.com/dair_ai/status/2110913639104561551) — X
+- [DAIR.AI on X: "Learn to build custom harnesses, folks! Here is a highly recommended paper from Google on recursive agent harnessing. Great insights if you work on evolving your harnesses. It also offers an important discussion of recursive self-improvement and evolving harnesses for https://t.co/1TyOnl8dm4" / X](https://x.com/dair_ai/status/2110755132548038788) — X
+- [DAIR.AI on X: "Recursive self-improvement is one of the most discussed ideas in AI right now. RSI-Anything measures it in code repair, GUI agents, lab planning, and chemistry. They find that the lab-planning score more than doubles from 21.80% to 46.01% across five policy versions. The https://t.co/fh8fb11gbz" / X](https://x.com/dair_ai/status/2110415486567776682) — X
+- [DAIR.AI on X: "Brilliant paper on agentic continual learning from Meta and MIT. (bookmark it) Agent memory harnesses usually only write forward. A lesson goes into the bank and is never checked against whether it helped. This work proposes ReHarness, which rewrites the reflections an agent https://t.co/2aVmmXl5HJ" / X](https://x.com/dair_ai/status/2110017231778373722) — X
+- [Sebastian Raschka on X: "A lot of hype around OpenAI's Astra model here on my timeline today. Apparently, this goes back to a new article from The Information, which said Astra is a "recurrent depth or looped transformer". It's always interesting to read about new or different approaches (including https://t.co/i0F5zAEayr" / X](https://x.com/rasbt/status/2095141254958858496) — X
+- [Xudong Han on X: "终于解读到一篇关于 FDE 的论文了，对 FDE 感兴趣的可以看看。 相比平时从岗位、公司案例去理解 FDE，这篇《FDE-Gym》更像是在用一套系统评测，研究 AI 到底能不能承担 Forward Deployed Engineer 这类真实企业交付工作。 作者把真实企业项目改造成 95 个任务，覆盖金融、医疗、制造、能源等 18 https://t.co/b4pTvmg9gR" / X](https://x.com/Xudong07452910/status/2111306709318951189) — X
+- [(5) DAIR.AI on X: "🥇Top AI Papers of the Week " / X](https://x.com/dair_ai/status/2111862720446202052) — X
+- [(8) DailyPapers (@HuggingPapers) / X](https://x.com/HuggingPapers) — X
+- [(6) Harrison Chase on X: "Goal Engineering: How to Design Goals" / X](https://x.com/hwchase17/status/2121635683999883577) — X
+- [(6) Ronald van Loon on X: "Google Japan Unveils Infinite Mobius Strip Keyboard for Multi-User Coding by @spaceandtech_ #Innovation #EmergingTech #Technology https://t.co/pb5U2bz3fS" / X](https://x.com/Ronald_vanLoon/status/2121955926617837908) — X
+- [(6) Avi Chawla on X: "How to Deploy Agent Teams Across Your Company That Work Like Actual Employees (Complete Guide)" / X](https://x.com/_avichawla/status/2121195945539096855) — X
+- [(6) meng shao on X: "SpaceXSI 团队 Poteto「All Code Is Slop (Except Mine)」：Grok Bot 把纠正写进代码，一个月合 1.1 万 PR" / X](https://x.com/shao__meng/status/2121947842050982253) — X
+- [AI 在 Web 开发中容易出错的 10 大问题 | Blog | Chrome for Developers](https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev?hl=zh_cn) — Google
+- [博客 | OpenAI 开发者 --- Blog | OpenAI Developers](https://developers.openai.com/blog) — OpenAI
+- [News — Google DeepMind](https://deepmind.google/blog/page/2/) — Google
+- [NVIDIA 技术博客 --- NVIDIA Technical Blog](https://developer.nvidia.com/blog) — NVIDIA
+- [研究 | OpenAI](https://openai.com/zh-Hans-CN/research/) — OpenAI
+- [AMD Technical Articles & Blogs](https://www.amd.com/en/developer/resources/technical-articles.html#sortCriteria=%40amd_release_date%20descending) — AMD
+- [Artificial Intelligence](https://aws.amazon.com/cn/blogs/machine-learning/) — AWS
+- [基于图的智能体智能——亚马逊科学 --- Graph-centric agentic intelligence - Amazon Science](https://www.amazon.science/blog/graph-centric-agentic-intelligence) — Amazon Science
+- [Blog - Amazon Science](https://www.amazon.science/blog) — Amazon Science
+- [Microsoft Dev Blogs: Code, News, and Insights for Developers](https://devblogs.microsoft.com/) — Microsoft
+- [Elevate | Addy Osmani | Substack](https://addyo.substack.com/) — Substack
+- [AddyOsmani.com](https://addyosmani.com/) — addyosmani.com
+- [Radar – O’Reilly](https://www.oreilly.com/radar/) — O'Reilly
+- [Product Market Fit | Guillermo Flor | Substack](https://www.productmarketfit.tech/) — productmarketfit.tech
+- [(5) GitHub (@github) / X](https://x.com/github) — X
+- [Use cases · Claude Academy](https://academy.claude.com/use-cases) — Anthropic
+- [Newsroom \\ Anthropic](https://www.anthropic.com/news) — Anthropic
+- [数学、统计学和数据隐私方面的咨询 --- Consulting in mathematics, statistics, and data privacy](https://www.johndcook.com/blog/) — johndcook.com
+- [Introducing Grok 4.6 | SpaceXAI](https://x.ai/news/grok-4-6) — x.ai
+- [d1.2: State-of-the-Art Omnimodal Decision Models | Blog | Liquid AI](https://www.liquid.ai/blog/d1-2) — liquid.ai
+- [MAI Code 2 and Code 2 Flash: Everyday coding at scalable prices | Microsoft AI](https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/) — Microsoft
+- [Khairallah AL-Awady on X: "Loop Engineering: The 20-Step Roadmap From Prompter to Loop Designer" / X](https://x.com/eng_khairallah1/status/2075862184299565100) — X
+- [Joon Lee on X: "Making Fable Cheaper Than Opus" / X](https://x.com/joon_h_lee/status/2076714221837173097) — X
+- [从解决身边“小问题”开始——人工智能学院三个学生创业团队的故事](https://mp.weixin.qq.com/s/w44u5cZcipzvmQt16U6w1Q) — 微信公众号
+- [78万次下载背后——人工智能学院学子王博升的AI创业之路](https://mp.weixin.qq.com/s/SnUZ4ySx7cwmnmyF15YoDw) — 微信公众号
+- [“你好！有什么可以帮助你的吗？”](https://mp.weixin.qq.com/s/PeNHGe0PTQCGTREWsmSSkA) — 微信公众号
+- [让AI辅导员成为你的24小时“校园全能搭子”](https://mp.weixin.qq.com/s/4gnMFioB6IiC_cQ27mXNNA) — 微信公众号
+- [Agents Anywhere：手机遥控多个编程 Agent](https://mp.weixin.qq.com/s/5Y3z-YLsGQdOiAX5dCih4Q) — 微信公众号
+- [七牛开发者 的文章 - SegmentFault 思否](https://segmentfault.com/u/qiniudev/articles) — 思否
+- [138. 对罗福莉3.5小时访谈：AI范式已然巨变！OpenClaw、Agent范式很吃后训练、卡的分配、组织平权 - 张小珺Jùn｜商业访谈录 | 小宇宙 - 听播客，上小宇宙](https://www.xiaoyuzhoufm.com/episode/69eae15a1e94ae692107cc50) — 小宇宙
+- [什么是前沿部署工程？ | Invisible Blog --- What is Forward Deployed Engineering? | Invisible Blog](https://invisibletech.ai/blog/what-is-forward-deployed-engineering) — invisibletech.ai
+- [人工智能暗输出：隐形输出的可见代价 --- AI Dark Output: The Visible Cost of Invisible Output](https://newsletter.semianalysis.com/p/ai-dark-output-the-visible-cost-of) — newsletter.semianalysis.com
+- [Vibe Coding 实测：杀疯了的 GPT-5.5 真的有它说的那么强么？](https://mp.weixin.qq.com/s/Uy_Y3YrR_qQ2UIfcgEl2Kg) — 微信公众号
+- [从对话到执行：如何用 OpenClaw + Home Assistant “重构”智能家居](https://mp.weixin.qq.com/s/z434AghQfDBOKd0Vzy8Rkw) — 微信公众号
+- [微信官方 ClawBot 插件正式上线：4 步把 OpenClaw 🦞 装进你的微信！](https://mp.weixin.qq.com/s/JzLpPdJLofZEpmUGU9M2eA) — 微信公众号
+- [给 OpenClaw 上装备：养“龙虾”的 10 个实用 Skill 推荐](https://mp.weixin.qq.com/s/kOsbOMD1yH2-x3tMWDrwvg) — 微信公众号
+- [GPT-5.4 重磅更新，OpenClaw 解锁“最强大脑”！“养虾”最新教程拿走不谢~](https://mp.weixin.qq.com/s/BSALSrR5s-y2PDavjaCiIA) — 微信公众号
+- [拒绝黄牛！用 OpenClaw 手搓“余票捡漏神器”，终于抢到回家的票](https://mp.weixin.qq.com/s/nTGg7S7Tv6jnXtF9vRCrQw) — 微信公众号
+- [想用 OpenClaw 又怕被黑？这套“保姆级”安全方案，让你的 AI 助手 24h 待命且听话](https://mp.weixin.qq.com/s/uIH34RGM1gCWCjfiGi9QxA) — 微信公众号
+- [Mac Mini 平替！Moltbot x LAS：3 分钟复刻硅谷最火 AI 员工](https://mp.weixin.qq.com/s/QXOD10yd34DwY8v1kHYQew) — 微信公众号
+- [Claude Code + Skill：用 AI 替代了月薪 3 万的 SEO 专员](https://mp.weixin.qq.com/s/xjUmDknNg33MXbGOoTiP9A) — 微信公众号
+- [硬核教程！手搓豆包 AI 手机：Open-AutoGLM 与 GELab-Zero 详细指南](https://mp.weixin.qq.com/s/T3n63LE7URUSfCGm0a8Tog) — 微信公众号
+- [(6) 【最新】ChatGPT Plus/Pro国内充值购买方法汇总，直接支付宝搞定，全网最全！ - YouTube](https://www.youtube.com/watch?v=t1vxaXpiaW0) — YouTube
+- [几款免费的语音转文字工具推荐（附识别准确度排行榜） - 哔哩哔哩](https://www.bilibili.com/read/cv21023516/?opus_fallback=1) — 哔哩哔哩
+- [AI-Powered Note-Taking Tips & Workflow Guides – Pixno Blog](https://photes.io/blog/zh/blog) — photes.io
+- [新闻 |快乐杂志 --- News | Happy Mag](https://happymag.tv/news/) — happymag.tv
+- [InfoQ 2026年度中国技术力量榜单评选：铭刻技术新边界，发现正在塑造世界的产品、方案与团队](https://www.infoq.cn/form/?id=3464) — InfoQ
+- [中国技术力量榜单](https://www.infoq.cn/zones/chinatechawards2025/) — InfoQ
+- [微信公众平台](https://mp.weixin.qq.com/s/jbu5Da6grGTb3PWbXki7FQ) — 微信公众号
+- [Sentient Labs: The home for open-source AI reasoning](https://www.sentient.xyz/blog) — sentient.xyz
+- [XiaoHu.AI 共创工学 一起学AI | XiaoHu.AI 学院](https://www.xiaohu.ai/c/cocreation/) — xiaohu.ai
+- [精选开源AI产品与工具 - 发现最新人工智能开源项目 | AIBase产品库](https://app.aibase.com/zh/discover) — app.aibase.com
+- [初级一：AI 时代，会说话就会编程 | Easy-Vibe 教程](https://datawhalechina.github.io/easy-vibe/zh-cn/stage-0/0.2-ai-capabilities-through-games/) — datawhalechina.github.io
+- [微信公众平台](https://mp.weixin.qq.com/s/MXIJzFJA8cAhUhmeVOdmSw) — 微信公众号
+- [线性——规划和构建产品](https://linear.app/) — linear.app
+- [Stripe | 金融基础设施，托举营收增长](https://stripe.com/zh-us) — Stripe
+- [Paper2Any](https://dcai-paper2any.nas.cpolar.cn/) — dcai-paper2any.nas.cpolar.cn
+- [DeepSeek开源大模型记忆模块！梁文锋署名新论文，下一代稀疏模型提前剧透](https://mp.weixin.qq.com/s/2Bs7ldBM-DKTjjyAcMvopA) — 微信公众号
+- [Teamo - 夕小瑶团队推出的多Agent协作AI智能体 | AI工具集](https://ai-bot.cn/sites/65208.html) — ai-bot.cn
+- [Feed | XiaoHu.AI 学院](https://www.xiaohu.ai/feed) — xiaohu.ai
+- [🌟 AI 编程零基础入门教程 Vibe Coding - 鱼皮的 AI 知识库（免费） - 鱼皮AI导航](https://ai.codefather.cn/library/2010994846520700929) — ai.codefather.cn
+- [编程导航 - 程序员一站式编程学习交流社区，做您编程学习路上的导航员](https://www.codefather.cn/) — codefather.cn
+- [麦肯锡AI趋势报告_2509](https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organizational%20performance/our%20insights/the%20agentic%20organization%20contours%20of%20the%20next%20paradigm%20for%20the%20ai%20era/the-agentic-organization-contours-of-the-next-paradigm-for-the-ai-era.pdf) — McKinsey
+- [260206克劳德代码是拐点](https://newsletter.semianalysis.com/p/claude-code-is-the-inflection-point) — newsletter.semianalysis.com
+- [EasyTier 简介 | EasyTier - 简单、安全、去中心化的异地组网方案](https://easytier.cn/guide/introduction.html) — easytier.cn
+- [02Claude Code正在“杀死”程序员？](https://mp.weixin.qq.com/s/Bmn17i5RLXaPkgcvbQEfFQ) — 微信公众号
+- [SemiAnalysis – Bridging the gap between the world's most important industry, semiconductors, and business.](https://semianalysis.com/) — semianalysis.com
+- [OpenClaw 多 Agent 协同与编排：从"聊天机器人"到"智能工作团队"的跨越](https://mp.weixin.qq.com/s/kQFqfIxHE06ocfr1YK4RqA) — 微信公众号
+- [15 AI Animation Video Generators for Content Creation in 2026 | DigitalOcean](https://www.digitalocean.com/resources/articles/ai-animation-video-generator) — DigitalOcean
+- [(28) AI predictions: Job markets, Codex beats Claude, and the death of org charts | Dan Shipper - YouTube](https://www.youtube.com/watch?v=4D3hDmGhFhA&t=154s) — YouTube
+- [CodexGuide | CodexGuide](https://codexguide.ai/) — codexguide.ai
+- [(40) Decoder with Nilay Patel - YouTube](https://www.youtube.com/@DecoderPod/shorts) — YouTube
+- [微信公众平台](https://mp.weixin.qq.com/s/6ac1YV56oCc5n0re_mAQIw) — 微信公众号
+- [(1) Satya Nadella on X: "A frontier without an ecosystem is not stable" / X](https://x.com/satyanadella/status/2066182223213293753) — X
+- [ZARA on X: "How to Master Claude for Knowledge work. A practical framework to get consistently better results from Claude in your professional work: 👇 https://t.co/gJ1ZoJVtAU" / X](https://x.com/HeyZaraKhan/status/2072593749151293465) — X
+- [ZARA on X: "After 3 years of using Claude, I can say it’s the technology that has revolutionized my life. Here are 10 prompts I use daily that have transformed my day-to-day life and could do the same for you: (save this) https://t.co/TMSExc3jIr" / X](https://x.com/HeyZaraKhan/status/2029590577680162969) — X
+- [小日志 --- Lil'Log](https://lilianweng.github.io/) — lilianweng.github.io
+- [仔细审视尺度定律 | Lil'Log --- Scaling Laws, Carefully | Lil'Log](https://lilianweng.github.io/posts/2026-06-24-scaling-laws/) — lilianweng.github.io
+- [Blog | ChatPRD — Product Management Insights & AI Tips](https://www.chatprd.ai/blog) — chatprd.ai
+- [🎙️ 我如何使用人工智能：Claude Cowork 背后的工程师如何实际使用 Claude Cowork 以及在 2026 年 Google I/O 大会上发布了哪些功能 --- 🎙️ How I AI: How the engineer behind Claude Cowork actually uses Claude Cowork & What launched at Google I/O 2026](https://www.lennysnewsletter.com/p/how-i-ai-how-the-engineer-behind) — lennysnewsletter.com
+- [(17) 智能体社交革命：AI Agent是怎么来到你我身边的？ - YouTube](https://www.youtube.com/watch?v=JGiguIv6m8s&t=960s) — YouTube
+- [Zhang Xiaojun Podcast - YouTube](https://www.youtube.com/@xiaojunpodcast) — YouTube
+- [硅谷101 - YouTube](https://www.youtube.com/@TheValley101) — YouTube
+- [Lenny's Podcast - YouTube](https://www.youtube.com/@LennysPodcast) — YouTube
+- [(1) Teamily AI on X: "Introducing Teamily AI: the world's first human + AI social network, built for better connection and collaboration. This is the first time our founders @AidenChaoyangHe and @avestime speaking on camera in this way — because they genuinely wanted to share Teamily AI with you https://t.co/K5B2bfOMd3" / X](https://x.com/teamily_ai/status/2022059522974757098?s=46) — X
+- [(16) Dario Amodei & Marc Benioff: Future of AI - YouTube](https://www.youtube.com/watch?v=F3QDC7HDMyg) — YouTube
+- [YouTube 字幕下载器 - DownloadYoutubeSubtitles.com](https://www.downloadyoutubesubtitles.com/zh) — downloadyoutubesubtitles.com
+- [Jeff Dean: The 1% Rule for Building in AI : YC Startup Library | Y Combinator](https://www.ycombinator.com/library/Vy-jeff-dean-the-1-rule-for-building-in-ai) — Y Combinator
+- [(34) My top secrets to running an AI Agent Workforce - YouTube](https://www.youtube.com/watch?v=EzQAgnjTq2k) — YouTube
+- [(34) Garry Tan: New Rules for Founders - YouTube](https://www.youtube.com/watch?v=fsTtKywmWlU) — YouTube
+- [Garry Tan: Own Your Intelligence : YC Startup Library | Y Combinator](https://www.ycombinator.com/library/WX-garry-tan-own-your-intelligence) — Y Combinator
+- [Kyle Jeong on X: "Code mode is all you need: Why agents writing code > calling tools" / X](https://x.com/kylejeong/status/2079995779700363502) — X
+- [Articles - Max Design](https://www.maxdesign.com.au/articles/index.html) — maxdesign.com.au
+- [最新数据库话题 - Datamain](https://datamain.dev/c/db/6) — datamain.dev
+- [ShikiLab 好工具让生命长度加倍](https://shikilab.cn/) — shikilab.cn
+- [Shiki’s AI Page.CN](https://shiki23.notion.site/Shiki-s-AI-Page-CN-12d5ffe13d72483bbe66493ba3589e63) — shiki23.notion.site
+- [langchain.com/blog/agent-observability-needs-feedback-to-power-learning](https://www.langchain.com/blog/agent-observability-needs-feedback-to-power-learning) — LangChain
+- [首次调用 API | DeepSeek API Docs](https://api-docs.deepseek.com/zh-cn/) — DeepSeek
+- [随时随地连接、保护和构建 | Cloudflare](https://www.cloudflare.com/zh-cn/) — Cloudflare
+- [Virtual Memory: Page Tables, TLBs, and Linux Internals](https://blog.codingconfessions.com/p/virtual-memory) — blog.codingconfessions.com
+- [Free UK Address Generator – Fake British Addresses](https://addressgenerator.top/uk-address-generator) — addressgenerator.top
+- [半小时讲透AI算力（轻科技） - 7 全球算力竞赛：谁在领跑？ - 樊中恺 - 微信读书](https://weread.qq.com/web/reader/628321d0813abb4b4g017d7bkd3d322001ad3d9446802347) — 微信读书
+- [Hacker News --- 黑客新闻](https://news.ycombinator.com/) — Hacker News
+- [The best products in your inbox](https://www.producthunt.com/newsletters?ref=header_nav) — Product Hunt
+- [Algorhythm——训练模式。练习 LeetCode。 --- Algorhythm — Train the pattern. Practice on LeetCode.](https://algo-rhythm.dev/en/) — algo-rhythm.dev
+- [Simon Willison’s Weblog](https://simonwillison.net/) — simonwillison.net
+- [博客 - AICC - AI.cc](https://www.ai.cc/zh/blog/) — ai.cc
+- [GPT Image Generation Models Prompting Guide](https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide) — OpenAI
+- [你的 AI 代理需要一个终端，而不仅仅是一个向量数据库 |冒险节拍 --- Your AI agents need a terminal, not just a vector database | VentureBeat](https://venturebeat.com/orchestration/your-ai-agents-need-a-terminal-not-just-a-vector-database) — VentureBeat
+- [VentureBeat | Transformative tech coverage that matters](https://venturebeat.com/category/orchestration) — VentureBeat
+- [Engadget | Technology News & Expert Reviews](https://www.engadget.com/) — Engadget
+- [Build Fast with AI](https://www.buildfastwithai.com/blogs) — buildfastwithai.com
+- [人工智能新闻与人工智能 |科技冲击 --- AI News & Artificial Intelligence | TechCrunch](https://techcrunch.com/category/artificial-intelligence/) — TechCrunch
+- [News](https://variety.com/v/film/news/) — Variety
+- [The Ultimate AI Tool Directory: Reviews & Tutorials](https://www.aiai.com/blog/) — aiai.com
+- [Reviews | Creative Bloq](https://www.creativebloq.com/reviews) — creativebloq.com
+- [AI 图像生成提示指南：写出更好的提示以获得惊艳效果 |上采样器 --- AI Image Generation Prompt Guide: Write Better Prompts for Stunning Results | Upsampler](https://upsampler.com/blog/ai-image-generation-prompt-guide) — upsampler.com
+- [OpenAI Codex 使用教程：从安装到 GPT-5.5 实战，深度对比 DeepSeek V4](https://appark.ai/cn/blog/openai-codex-guide-gpt55-vs-deepseekv4) — appark.ai
+- [Appark - 免费应用数据分析工具](https://appark.ai/cn) — appark.ai
+- [Appark 博客 | 应用数据分析、ASO 与增长教程](https://appark.ai/cn/blog/) — appark.ai
+- [Trybiut Blog - Financial Management Tips & Tax Guides Spain 2026](https://trybiut.com/blog) — trybiut.com
+- [The Stack](https://www.thestack.technology/) — thestack.technology
+- [行者AI视频 on X: "10分钟搞定！OpenClaw接入微信才是天选组合！（附详细教程）" / X](https://x.com/joshesye/status/2030847335702679693?s=20) — X
+- [首届“养虾大会”倒计时：最懂OpenClaw的人都来了！](https://mp.weixin.qq.com/s/4ZYbv0drBCP4x_qHs3EPhw) — 微信公众号
+- [(1) 烁皓 on X: "Hermes Agent 安装教程：看完就能去闲鱼接单" / X](https://x.com/eternityspring/status/2041735065865220416) — X
+- [(1) Meta Alchemist on X: "The Best Claude Alternatives for Openclaw & Hermes + Guide To Make Them Even Better" / X](https://x.com/meta_alchemist/status/2040416725775352258) — X
+- [(1) Garry Tan on X: "If you want your OpenClaw or Hermes Agent to be able to have perfect total recall of all 10,000+ markdown files, GBrain is here to help. It's exactly my OpenClaw/Hermes Agent setup. MIT-licensed open source. Hope it helps you build your mini-AGI. https://t.co/yFpFU4pn5b" / X](https://x.com/garrytan/status/2042497872114090069) — X
+- [MiniMax M2.7 × Hermes Agent：开启自我进化的 Agent 工作流](https://mp.weixin.qq.com/s/83ztz3kL5DHE8KMpNONLsQ?from=industrynews&color_scheme=light) — 微信公众号
+- [HarnessEval: The Era of Harness for Benchmarking — MirroS](https://mirros.ai/blog/harnesseval) — mirros.ai
+- [DFlash_Decode — Inco AI](https://inco.ai/blog/) — inco.ai
+- [微信公众平台](https://mp.weixin.qq.com/s/ejCCchrjXddFAwGUXms5Uw) — 微信公众号
+- [微信公众平台](https://mp.weixin.qq.com/s/fXCXahLtrrs67em5i50yRQ) — 微信公众号
+- [(10) Tanay Harinkhede on X: "Top YouTube Channels to Master Tech Skills. 1. SQL https://t.co/fPTlbdE25y 2. Excel https://t.co/0Tirka2DZV 3. Statistics https://t.co/DTHZMI1p2w 4. Math https://t.co/mJvUo9muIx… 5. Python https://t.co/lIJMkcCp9d 6. Data Analysis https://t.co/3LmGwylC9R 7. Machine https://t.co/ZorDrjoZHO" / X](https://x.com/Tanaypawar27/status/2098813008629882903) — X
+- [微信公众平台](https://mp.weixin.qq.com/s/j5b3OokW552SM3iNLMoXkQ) — 微信公众号
+- [(6) Mai Yang on X: "非 CS 出身的 Lauren Tan，是怎么一步步放手给 agent 的" / X](https://x.com/MaiYangAI/status/2111603532210299234) — X
+- [Sakana AI on X: "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery Blog: https://t.co/u7SoNlgPtl GitHub: https://t.co/xRO5vjE7QH arXiv: https://t.co/adjRTJ3XPD Since 2024, we’ve used The AI Scientist as a way to test how far AI alone can take scientific https://t.co/ODLbBxRecS" / X](https://x.com/SakanaAILabs/status/2110738746304061491) — X
+- [Daily Dose of Data Science on X: "11 LLM eval methods AI engineers must know: (bookmark this) The tricky part about LLM evaluation is that there is no single metric that tells you whether a system is good. The right evaluation method depends on what you are trying to measure. You may want to compare an output https://t.co/pndLJ97c4K" / X](https://x.com/DailyDoseOfDS_/status/2109577335305596975) — X
+- [开发者关系十大定义 | 开发者关系基金会 --- Top 10 Definitions of Developer Relations | DevRel Foundation](https://dev-rel.org/blog/2025-08-18-top-10-definitions-of-devrel) — dev-rel.org
+- [使用 LeanMessage 开发 H5 互动游戏_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1xx41167Ck/?vd_source=ab1307c40d7128a4b0b06fbc34b6fe0a) — 哔哩哔哩
